@@ -6,7 +6,7 @@
 
 ---
 
-## 📖 About the Project
+# 📖 About the Project
 
 **Human Life Saver** is a healthcare-focused web application designed to provide quick access to essential medical resources. The platform aims to bridge the gap between blood donors, patients, and healthcare services by offering a simple, user-friendly, and responsive interface.
 
