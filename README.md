@@ -58,7 +58,7 @@ Human-Life-Saver/
 
 ## 🚀 Getting Started
 
-### Clone the Repository
+## Clone the Repository
 
 ```bash
 git clone https://github.com/your-username/Human-Life-Saver.git
